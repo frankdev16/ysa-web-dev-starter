@@ -17,16 +17,16 @@ body {
 
 header, nav, footer {
     grid-column: 1/-1;
-    background-color: black;
+    background-color: rgb(40, 40, 40);
     color: bisque;
 }
 
 nav {
-    background-color: blue;
+    background-color: black;
 }
 
 nav ul {
-    background-color: grey;
+    /* background-color: grey; */
     list-style: none;
     display: flex;
     justify-content: space-around;
@@ -38,9 +38,14 @@ header {
     text-align: center;
 }
 
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
 nav li {
-    background-color: brown;
-    padding: 5rem;
+    /* background-color: brown; */
+    /* padding: 5rem; */
 } 
 
 header,
@@ -54,4 +59,20 @@ footer {
 
 nav li {
     font-size: 2.5rem;
+}
+
+aside {
+  background-color: rgb(4, 79, 79);
+}
+
+aside li{
+  list-style: none;
+  font-size: 1.8rem;
+  padding: 1.5rem;
+  border: 1px solid black;
+}
+
+aside li a {
+  text-decoration: none;
+  color: bisque;
 }
