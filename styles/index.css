@@ -17,7 +17,7 @@ body {
 
 header, nav, footer {
     grid-column: 1/-1;
-    background-color: rgb(40, 40, 40);
+    background-color: rgb(46, 46, 46);
     color: bisque;
 }
 
@@ -69,10 +69,42 @@ aside li{
   list-style: none;
   font-size: 1.8rem;
   padding: 1.5rem;
-  border: 1px solid black;
+  border: 6px solid black;
+  margin: 2rem;
 }
 
 aside li a {
   text-decoration: none;
   color: bisque;
 }
+
+footer img {
+  width: 2.5rem;
+  /* margin-top: 2rem; */
+}
+
+footer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#social-icons img{
+  margin:0 5rem;
+}
+
+.social img {
+  margin: 0 1rem;
+}
+
+nav{
+    background-color: rgb(14, 14, 67);
+}
+
+/* nav>ul{
+    background-color: green;
+}
+
+nav ul li{
+    background-color: red;
+} */
